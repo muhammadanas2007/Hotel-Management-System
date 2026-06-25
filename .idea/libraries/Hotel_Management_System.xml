@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Hotel Management System">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Hotel Management System/ResultSet2xml.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Hotel Management System/mysql-connector-java-8.0.28.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

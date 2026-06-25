@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d979bd14-e012-4f44-853e-806a57ead4a2" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="64" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000001626271995" />
+      <entry key="S2" value="1.0357108482375121" />
+      <entry key="S5" value="1.266398035581831" />
+      <entry key="S10" value="1.6084850781138107" />
+      <entry key="S30" value="3.0695965130857763" />
+      <entry key="S60" value="4.398532150834031" />
+      <entry key="M2" value="5.50240993971223" />
+      <entry key="M5" value="6.760430076154159" />
+      <entry key="M10" value="7.854925616400693" />
+      <entry key="M15" value="9.14544843383516" />
+      <entry key="M30" value="21.90897645051938" />
+      <entry key="H1" value="66.12556137082407" />
+      <entry key="H2" value="131.81856664692725" />
+      <entry key="H4" value="190.33466697151457" />
+      <entry key="D1" value="260.8047735267493" />
+      <entry key="W1" value="275.47130301047054" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.8612942569902935E-107" />
+      <entry key="MS500" value="4.5077830630719785E-22" />
+      <entry key="S2" value="4.615530549230083E-6" />
+      <entry key="S5" value="0.008390041824593464" />
+      <entry key="S10" value="0.1463494328526463" />
+      <entry key="S30" value="1.4116543990740607" />
+      <entry key="S60" value="2.629151885401106" />
+      <entry key="M2" value="3.625772338139975" />
+      <entry key="M5" value="4.543789669364668" />
+      <entry key="M10" value="5.098356070555068" />
+      <entry key="M15" value="5.510055311886181" />
+      <entry key="M30" value="7.970261348610796" />
+      <entry key="H1" value="15.90995319367739" />
+      <entry key="H2" value="27.86933242942741" />
+      <entry key="H4" value="38.66326283190431" />
+      <entry key="D1" value="51.78297447268369" />
+      <entry key="W1" value="54.52656948219755" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="8.12050004923523E-6" />
+      <entry key="MS500" value="0.09592167421183839" />
+      <entry key="S2" value="0.5709374224504589" />
+      <entry key="S5" value="0.9823369924860483" />
+      <entry key="S10" value="1.5267050492189769" />
+      <entry key="S30" value="4.286753331382403" />
+      <entry key="S60" value="6.8795049820597916" />
+      <entry key="M2" value="9.033730151298089" />
+      <entry key="M5" value="11.25908726879679" />
+      <entry key="M10" value="12.928497556764619" />
+      <entry key="M15" value="14.63771534993217" />
+      <entry key="M30" value="29.866072669354" />
+      <entry key="H1" value="82.02266561699359" />
+      <entry key="H2" value="159.67715141866023" />
+      <entry key="H4" value="228.99069967866427" />
+      <entry key="D1" value="312.58617881175104" />
+      <entry key="W1" value="329.99763762010974" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2OF42r0uFwRiBl3mghjUW9EtizA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AddEmployee.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckOut.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Dashboard.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Login.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ManagerInfo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NewCustomer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Reception.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SearchRoom.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Splash.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UpdateCheck.executor&quot;: &quot;Run&quot;,
+    &quot;Application.addDriver.executor&quot;: &quot;Run&quot;,
+    &quot;Application.admin.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/YouTube Project/Electricity-Billing-System-master/Electricity-Billing-System-master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="CheckOut" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Hotel.Management.System.CheckOut" />
+      <module name="Hotel Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Hotel.Management.System.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Reception" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Hotel.Management.System.Reception" />
+      <module name="Hotel Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Hotel.Management.System.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Splash" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Hotel.Management.System.Splash" />
+      <module name="Hotel Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Hotel.Management.System.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UpdateRoom (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Hotel.Management.System.UpdateRoom" />
+      <module name="Hotel Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Hotel.Management.System.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UpdateRoom" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Hotel.Management.System.UpdateRoom" />
+      <module name="Hotel Management System" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Hotel.Management.System.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CheckOut" />
+        <item itemvalue="Application.Reception" />
+        <item itemvalue="Application.Splash" />
+        <item itemvalue="Application.UpdateRoom (1)" />
+        <item itemvalue="Application.UpdateRoom" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d979bd14-e012-4f44-853e-806a57ead4a2" name="Changes" comment="" />
+      <created>1681142793061</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1681142793061</updated>
+      <workItem from="1781186517912" duration="52000" />
+      <workItem from="1781267824925" duration="173000" />
+      <workItem from="1781268030528" duration="3609000" />
+      <workItem from="1781271687159" duration="1802000" />
+      <workItem from="1781341095299" duration="668000" />
+      <workItem from="1781342890599" duration="397000" />
+      <workItem from="1781344107818" duration="856000" />
+      <workItem from="1781344995933" duration="39000" />
+      <workItem from="1781347670937" duration="7038000" />
+      <workItem from="1781355337664" duration="4000" />
+      <workItem from="1781355375210" duration="6417000" />
+      <workItem from="1781428448914" duration="10599000" />
+      <workItem from="1781452280909" duration="1426000" />
+      <workItem from="1781597665536" duration="22000" />
+      <workItem from="1781602329843" duration="2000" />
+      <workItem from="1781609901896" duration="42000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
